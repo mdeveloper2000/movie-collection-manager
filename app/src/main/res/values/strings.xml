@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Filmes</string>
+    <string name="movie_icon">Movie icon</string>
+    <string name="search_hint">Pesquisar por título</string>
+    <string name="search_button">Pesquisar</string>
+    <string name="latest_text">Atualizações recentes</string>
+    <string name="new_description">Novo filme</string>
+    <string name="movie">Filme</string>
+    <string name="movie_picture">Imagem do filme</string>
+    <string name="movie_title">Título do filme</string>
+    <string name="movie_description">Descrição do filme</string>
+    <string name="save_movie">Salvar filme</string>
+    <string name="movie_id">Movie ID</string>
+    <string name="movie_edit">Editar filme</string>
+    <string name="movie_delete">Deletar filme</string>
+</resources>
